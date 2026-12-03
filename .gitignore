@@ -1,0 +1,20 @@
+# Python / Venv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Dataset & Large Artifacts (download via HuggingFace/Kaggle)
+data/
+catboost_info/
+*.csv
+*.pkl
+*.parquet
+*.feather
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+.DS_Store
